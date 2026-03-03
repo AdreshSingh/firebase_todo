@@ -43,3 +43,6 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Firebase-specific
+firebase_options.dart  # Add this to ignore the Firebase configuration file
